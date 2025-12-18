@@ -1,0 +1,457 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\developer_task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\checklist.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\checklist.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\postman\\collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\postman\\collection.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\database\\schema.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\items\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\items\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\items\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\items\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\items\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\items\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\items\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\auth\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\controllers\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\controllers\\api\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\controllers\\api\\itemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\middleware\\errorhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\services\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\services\\cacheservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|c:\\users\\dell\\desktop\\developer_task\\developer_task\\migrations\\20251217063308_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6758EEA1-400A-4C6B-8DB5-646C8F8ECBB0}|developer_task\\developer_task.csproj|solutionrelative:developer_task\\migrations\\20251217063308_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\.gitignore",
+              "RelativeDocumentMoniker": "developer_task\\.gitignore",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\.gitignore",
+              "RelativeToolTip": "developer_task\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAG/SURBVDhPrZRNTgIxFMerDIaEhHgU97JxwUKGGaNeQJdyCY0XUBDWGhg4AB\u002BuvQk7OQCRFTP1fXWmMxUMCT94ee177eu/LVQdFK31kTSJ0WgEIa0SMJ2A6QTHcF9iicQqlYpa/6zv2\u002B2HD5nuEkWR/l4udRzHZBtjGzFor1YrPR6P9WKx0MNhpN96vTuZThyLJ1AJLK/iJFFxjBanBsXIozqkWq2qev1c1Wq19063e0ZBwBNP4JaQ6WRC/i8ajQb5wWBAvnxyghpOqQPkC8L5IEEQKjgxaqOTFsCd65tb6nmlkur1\u002BxwXCgX58KfT7QptwvCK52wrSLcJvtUKOABkQ6HFXwbGsmMRBkchzpjNphLZDSrEn5G1qnsp\u002BPEtheloXouRnXDTTjhb5tXmeyg0IgzuliHp\u002By0OANbiOCDXp1IYo3mMUxBT8/mMA/8QhGH6ZzC4Zwi5ZqoQB9M3h62I/\u002B/SAQpniBmtPvdQyGeYUdgyX8pl05eIBSxmTzQYEYbc42AuJQWLGJNQEcrJG4A4BTHneSW2sqfKOyybkxXMPbAvrx3IsyLzkPJFmUcWYtDntjG6lIvnp8cvKXNIlPoFvstpJRlQPIAAAAAASUVORK5CYII=",
+              "WhenOpened": "2025-12-18T16:16:39.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CHECKLIST.md",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\CHECKLIST.md",
+              "RelativeDocumentMoniker": "developer_task\\CHECKLIST.md",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\CHECKLIST.md",
+              "RelativeToolTip": "developer_task\\CHECKLIST.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-17T06:38:19.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\README.md",
+              "RelativeDocumentMoniker": "developer_task\\README.md",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\README.md",
+              "RelativeToolTip": "developer_task\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAL4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-12-17T06:37:21.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "collection.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\postman\\collection.json",
+              "RelativeDocumentMoniker": "developer_task\\postman\\collection.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\postman\\collection.json",
+              "RelativeToolTip": "developer_task\\postman\\collection.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-17T06:35:19.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "schema.sql",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\database\\schema.sql",
+              "RelativeDocumentMoniker": "developer_task\\database\\schema.sql",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\database\\schema.sql",
+              "RelativeToolTip": "developer_task\\database\\schema.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-17T06:34:28.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20251217063308_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Migrations\\20251217063308_InitialCreate.cs",
+              "RelativeDocumentMoniker": "developer_task\\Migrations\\20251217063308_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Migrations\\20251217063308_InitialCreate.cs",
+              "RelativeToolTip": "developer_task\\Migrations\\20251217063308_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T06:33:09.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Details.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Items\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Details.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Items\\Details.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:23:33.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Edit.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Items\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Edit.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Items\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:22:48.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Create.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Items\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Create.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Items\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:21:57.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Index.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Items\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Items\\Index.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Items\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:20:08.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:17:45.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Auth\\Register.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Auth\\Register.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Auth\\Register.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Auth\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:16:55.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:15:59.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\appsettings.json",
+              "RelativeDocumentMoniker": "developer_task\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\appsettings.json",
+              "RelativeToolTip": "developer_task\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-13T11:11:10.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Program.cs",
+              "RelativeDocumentMoniker": "developer_task\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Program.cs",
+              "RelativeToolTip": "developer_task\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:06:05.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:13:20.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "developer_task\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "developer_task\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-17T06:02:02.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\Api\\ItemsController.cs",
+              "RelativeDocumentMoniker": "developer_task\\Controllers\\Api\\ItemsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\Api\\ItemsController.cs",
+              "RelativeToolTip": "developer_task\\Controllers\\Api\\ItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:50:09.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\ItemsController.cs",
+              "RelativeDocumentMoniker": "developer_task\\Controllers\\ItemsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\ItemsController.cs",
+              "RelativeToolTip": "developer_task\\Controllers\\ItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:47:23.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "developer_task\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "developer_task\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T05:45:31.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "developer_task\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "developer_task\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:02:56.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "developer_task\\Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "developer_task\\Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:01:07.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "developer_task\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "developer_task\\Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:01:55.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "developer_task\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\Item.cs",
+              "RelativeToolTip": "developer_task\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:00:05.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\User.cs",
+              "RelativeDocumentMoniker": "developer_task\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Models\\User.cs",
+              "RelativeToolTip": "developer_task\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:57:49.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ErrorHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "developer_task\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Middleware\\ErrorHandlingMiddleware.cs",
+              "RelativeToolTip": "developer_task\\Middleware\\ErrorHandlingMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:05:08.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CacheService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Services\\CacheService.cs",
+              "RelativeDocumentMoniker": "developer_task\\Services\\CacheService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\developer_task\\developer_task\\Services\\CacheService.cs",
+              "RelativeToolTip": "developer_task\\Services\\CacheService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:04:17.993Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

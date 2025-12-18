@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center py-5">
+    <h1 class="display-4">Welcome to MyApp</h1>
+    <p class="lead">A modern ASP.NET Core MVC application with Bootstrap</p>
+
+    @if (!User.Identity.IsAuthenticated)
+    {
+        <div class="mt-5">
+            <a asp-controller="Auth" asp-action="Register" class="btn btn-primary btn-lg me-2">
+                <i class="bi bi-person-plus"></i> Get Started
+            </a>
+            <a asp-controller="Auth" asp-action="Login" class="btn btn-outline-primary btn-lg">
+                <i class="bi bi-box-arrow-in-right"></i> Login
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="mt-5">
+            <a asp-controller="Items" asp-action="Index" class="btn btn-primary btn-lg">
+                <i class="bi bi-box-seam"></i> View My Items
+            </a>
+        </div>
+    }
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 text-center mb-4">
+        <i class="bi bi-shield-check display-3 text-primary"></i>
+        <h3 class="mt-3">Secure</h3>
+        <p>Built with security best practices including password hashing, CSRF protection, and secure cookies.</p>
+    </div>
+    <div class="col-md-4 text-center mb-4">
+        <i class="bi bi-lightning-charge display-3 text-success"></i>
+        <h3 class="mt-3">Fast</h3>
+        <p>Optimized with caching and efficient database queries for maximum performance.</p>
+    </div>
+    <div class="col-md-4 text-center mb-4">
+        <i class="bi bi-palette display-3 text-info"></i>
+        <h3 class="mt-3">Modern</h3>
+        <p>Beautiful UI built with Bootstrap 5 and responsive design for all devices.</p>
+    </div>
+</div>

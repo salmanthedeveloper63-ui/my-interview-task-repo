@@ -1,0 +1,288 @@
+2025-12-17 11:33:28.896 +05:00 [INF] Executed DbCommand (964ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+CREATE DATABASE [MyAppDb];
+2025-12-17 11:33:29.155 +05:00 [INF] Executed DbCommand (209ms) [Parameters=[], CommandType='"Text"', CommandTimeout='60']
+IF SERVERPROPERTY('EngineEdition') <> 5
+BEGIN
+    ALTER DATABASE [MyAppDb] SET READ_COMMITTED_SNAPSHOT ON;
+END;
+2025-12-17 11:33:29.193 +05:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-17 11:33:29.375 +05:00 [INF] Executed DbCommand (69ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [__EFMigrationsHistory] (
+    [MigrationId] nvarchar(150) NOT NULL,
+    [ProductVersion] nvarchar(32) NOT NULL,
+    CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+);
+2025-12-17 11:33:29.448 +05:00 [INF] Executed DbCommand (71ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2025-12-17 11:33:29.491 +05:00 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2025-12-17 11:33:29.651 +05:00 [INF] Executed DbCommand (148ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2025-12-17 11:33:29.677 +05:00 [INF] Applying migration '20251217063308_InitialCreate'.
+2025-12-17 11:33:29.740 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Users] (
+    [Id] int NOT NULL IDENTITY,
+    [Email] nvarchar(255) NOT NULL,
+    [PasswordHash] nvarchar(max) NOT NULL,
+    [Name] nvarchar(100) NULL,
+    [CreatedAt] datetime2 NOT NULL DEFAULT (GETDATE()),
+    [UpdatedAt] datetime2 NULL,
+    CONSTRAINT [PK_Users] PRIMARY KEY ([Id])
+);
+2025-12-17 11:33:29.752 +05:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Items] (
+    [Id] int NOT NULL IDENTITY,
+    [Name] nvarchar(200) NOT NULL,
+    [Description] nvarchar(1000) NULL,
+    [Price] decimal(18,2) NOT NULL,
+    [Quantity] int NOT NULL,
+    [UserId] int NOT NULL,
+    [CreatedAt] datetime2 NOT NULL DEFAULT (GETDATE()),
+    [UpdatedAt] datetime2 NULL,
+    CONSTRAINT [PK_Items] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Items_Users_UserId] FOREIGN KEY ([UserId]) REFERENCES [Users] ([Id]) ON DELETE CASCADE
+);
+2025-12-17 11:33:29.759 +05:00 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Items_UserId] ON [Items] ([UserId]);
+2025-12-17 11:33:29.761 +05:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE UNIQUE INDEX [IX_Users_Email] ON [Users] ([Email]);
+2025-12-17 11:33:29.781 +05:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20251217063308_InitialCreate', N'8.0.22');
+2025-12-17 11:40:01.882 +05:00 [INF] Starting web application
+2025-12-17 11:40:02.202 +05:00 [INF] User profile is available. Using 'C:\Users\DELL\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2025-12-17 11:40:02.698 +05:00 [INF] Now listening on: https://localhost:7041
+2025-12-17 11:40:02.700 +05:00 [INF] Now listening on: http://localhost:5230
+2025-12-17 11:40:02.799 +05:00 [INF] Application started. Press Ctrl+C to shut down.
+2025-12-17 11:40:02.800 +05:00 [INF] Hosting environment: Development
+2025-12-17 11:40:02.802 +05:00 [INF] Content root path: C:\Users\DELL\Desktop\developer_task\developer_task
+2025-12-17 11:40:04.877 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/ - null null
+2025-12-17 11:40:05.159 +05:00 [INF] Executing endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:40:05.217 +05:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller developer_task.Controllers.HomeController (developer_task).
+2025-12-17 11:40:05.238 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:40:05.480 +05:00 [INF] Executed ViewResult - view Index executed in 246.5707ms.
+2025-12-17 11:40:05.488 +05:00 [INF] Executed action developer_task.Controllers.HomeController.Index (developer_task) in 266.441ms
+2025-12-17 11:40:05.491 +05:00 [INF] Executed endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:40:05.501 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/ - 200 null text/html; charset=utf-8 633.6402ms
+2025-12-17 11:40:05.540 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:40:05.540 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - null null
+2025-12-17 11:40:05.540 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - null null
+2025-12-17 11:40:05.540 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:40:05.579 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 39.8884ms
+2025-12-17 11:40:05.580 +05:00 [INF] Sending file. Request path: '/js/site.js'. Physical path: 'C:\Users\DELL\Desktop\developer_task\developer_task\wwwroot\js\site.js'
+2025-12-17 11:40:05.580 +05:00 [INF] Sending file. Request path: '/css/site.css'. Physical path: 'C:\Users\DELL\Desktop\developer_task\developer_task\wwwroot\css\site.css'
+2025-12-17 11:40:05.587 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/js/site.js?v=hRQyftXiu1lLX2P9Ly9xa4gHJgLeR1uGN5qegUobtGo - 200 231 text/javascript 47.305ms
+2025-12-17 11:40:05.591 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/css/site.css?v=pAGv4ietcJNk_EwsQZ5BN9-K4MuNYS2a9wl4Jw-q9D0 - 200 362 text/css 51.2527ms
+2025-12-17 11:40:05.690 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 150.6798ms
+2025-12-17 11:40:06.986 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/favicon.ico - null null
+2025-12-17 11:40:07.594 +05:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\DELL\Desktop\developer_task\developer_task\wwwroot\favicon.ico'
+2025-12-17 11:40:07.596 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/favicon.ico - 200 5430 image/x-icon 610.994ms
+2025-12-17 11:40:13.005 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Auth/Register - null null
+2025-12-17 11:40:13.022 +05:00 [INF] Executing endpoint 'developer_task.Controllers.AuthController.Register (developer_task)'
+2025-12-17 11:40:13.028 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Register() on controller developer_task.Controllers.AuthController (developer_task).
+2025-12-17 11:40:13.534 +05:00 [INF] Executing ViewResult, running view Register.
+2025-12-17 11:40:13.626 +05:00 [INF] Executed ViewResult - view Register executed in 92.6327ms.
+2025-12-17 11:40:13.631 +05:00 [INF] Executed action developer_task.Controllers.AuthController.Register (developer_task) in 599.0237ms
+2025-12-17 11:40:13.637 +05:00 [INF] Executed endpoint 'developer_task.Controllers.AuthController.Register (developer_task)'
+2025-12-17 11:40:13.655 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Auth/Register - 200 null text/html; charset=utf-8 649.7981ms
+2025-12-17 11:40:13.686 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/lib/jquery-validation/dist/jquery.validate.min.js - null null
+2025-12-17 11:40:13.688 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:40:13.686 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js - null null
+2025-12-17 11:40:13.689 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:40:13.696 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 8.8537ms
+2025-12-17 11:40:13.723 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 34.3703ms
+2025-12-17 11:40:13.842 +05:00 [INF] Sending file. Request path: '/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js'. Physical path: 'C:\Users\DELL\Desktop\developer_task\developer_task\wwwroot\lib\jquery-validation-unobtrusive\jquery.validate.unobtrusive.min.js'
+2025-12-17 11:40:13.845 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js - 200 5824 text/javascript 159.0923ms
+2025-12-17 11:40:13.859 +05:00 [INF] Sending file. Request path: '/lib/jquery-validation/dist/jquery.validate.min.js'. Physical path: 'C:\Users\DELL\Desktop\developer_task\developer_task\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js'
+2025-12-17 11:40:13.861 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/lib/jquery-validation/dist/jquery.validate.min.js - 200 24601 text/javascript 175.9446ms
+2025-12-17 11:40:31.577 +05:00 [INF] Request starting HTTP/2 POST https://localhost:7041/Auth/Register - application/x-www-form-urlencoded 264
+2025-12-17 11:40:31.596 +05:00 [INF] Executing endpoint 'developer_task.Controllers.AuthController.Register (developer_task)'
+2025-12-17 11:40:31.624 +05:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(developer_task.Models.ViewModels.RegisterViewModel) on controller developer_task.Controllers.AuthController (developer_task).
+2025-12-17 11:40:35.242 +05:00 [INF] Executed DbCommand (129ms) [Parameters=[@__model_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT CASE
+    WHEN EXISTS (
+        SELECT 1
+        FROM [Users] AS [u]
+        WHERE [u].[Email] = @__model_Email_0) THEN CAST(1 AS bit)
+    ELSE CAST(0 AS bit)
+END
+2025-12-17 11:40:36.052 +05:00 [INF] Executed DbCommand (26ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 255), @p2='?' (Size = 100), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Users] ([CreatedAt], [Email], [Name], [PasswordHash], [UpdatedAt])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2025-12-17 11:40:36.085 +05:00 [INF] New user registered: salman@gmail.com
+2025-12-17 11:40:36.090 +05:00 [INF] Executing RedirectResult, redirecting to /Auth/Login.
+2025-12-17 11:40:36.094 +05:00 [INF] Executed action developer_task.Controllers.AuthController.Register (developer_task) in 4465.05ms
+2025-12-17 11:40:36.095 +05:00 [INF] Executed endpoint 'developer_task.Controllers.AuthController.Register (developer_task)'
+2025-12-17 11:40:36.102 +05:00 [INF] Request finished HTTP/2 POST https://localhost:7041/Auth/Register - 302 0 null 4525.4002ms
+2025-12-17 11:40:36.103 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Auth/Login - null null
+2025-12-17 11:40:36.110 +05:00 [INF] Executing endpoint 'developer_task.Controllers.AuthController.Login (developer_task)'
+2025-12-17 11:40:36.113 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller developer_task.Controllers.AuthController (developer_task).
+2025-12-17 11:40:36.118 +05:00 [INF] Executing ViewResult, running view Login.
+2025-12-17 11:40:36.147 +05:00 [INF] Executed ViewResult - view Login executed in 29.1149ms.
+2025-12-17 11:40:36.155 +05:00 [INF] Executed action developer_task.Controllers.AuthController.Login (developer_task) in 38.6581ms
+2025-12-17 11:40:36.161 +05:00 [INF] Executed endpoint 'developer_task.Controllers.AuthController.Login (developer_task)'
+2025-12-17 11:40:36.169 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Auth/Login - 200 null text/html; charset=utf-8 65.8338ms
+2025-12-17 11:40:36.229 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:40:36.235 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:40:36.246 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 18.9343ms
+2025-12-17 11:40:36.344 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 108.7254ms
+2025-12-17 11:40:52.041 +05:00 [INF] Request starting HTTP/2 POST https://localhost:7041/Auth/Login - application/x-www-form-urlencoded 243
+2025-12-17 11:40:52.049 +05:00 [INF] Executing endpoint 'developer_task.Controllers.AuthController.Login (developer_task)'
+2025-12-17 11:40:52.058 +05:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(developer_task.Models.ViewModels.LoginViewModel) on controller developer_task.Controllers.AuthController (developer_task).
+2025-12-17 11:40:52.169 +05:00 [INF] Executed DbCommand (18ms) [Parameters=[@__model_Email_0='?' (Size = 255)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[UpdatedAt]
+FROM [Users] AS [u]
+WHERE [u].[Email] = @__model_Email_0
+2025-12-17 11:40:52.604 +05:00 [INF] AuthenticationScheme: Cookies signed in.
+2025-12-17 11:40:52.606 +05:00 [INF] User logged in: salman@gmail.com
+2025-12-17 11:40:52.607 +05:00 [INF] Executing RedirectResult, redirecting to /Items.
+2025-12-17 11:40:52.608 +05:00 [INF] Executed action developer_task.Controllers.AuthController.Login (developer_task) in 546.2061ms
+2025-12-17 11:40:52.609 +05:00 [INF] Executed endpoint 'developer_task.Controllers.AuthController.Login (developer_task)'
+2025-12-17 11:40:52.611 +05:00 [INF] Request finished HTTP/2 POST https://localhost:7041/Auth/Login - 302 0 null 570.203ms
+2025-12-17 11:40:52.615 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items - null null
+2025-12-17 11:40:52.628 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:40:52.633 +05:00 [INF] Route matched with {action = "Index", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:40:52.662 +05:00 [INF] Cache miss for key: user_items_1
+2025-12-17 11:40:52.776 +05:00 [INF] Executed DbCommand (13ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[CreatedAt], [i].[Description], [i].[Name], [i].[Price], [i].[Quantity], [i].[UpdatedAt], [i].[UserId]
+FROM [Items] AS [i]
+WHERE [i].[UserId] = @__userId_0
+ORDER BY [i].[CreatedAt] DESC
+2025-12-17 11:40:52.784 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:40:52.801 +05:00 [INF] Executed ViewResult - view Index executed in 18.3606ms.
+2025-12-17 11:40:52.803 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Index (developer_task) in 167.2223ms
+2025-12-17 11:40:52.804 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:40:52.806 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items - 200 null text/html; charset=utf-8 191.0502ms
+2025-12-17 11:40:52.823 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:40:52.827 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:40:52.837 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 10.5093ms
+2025-12-17 11:40:52.842 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 19.1743ms
+2025-12-17 11:41:00.039 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items/Create - null null
+2025-12-17 11:41:00.049 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Create (developer_task)'
+2025-12-17 11:41:00.053 +05:00 [INF] Route matched with {action = "Create", controller = "Items"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:41:00.058 +05:00 [INF] Executing ViewResult, running view Create.
+2025-12-17 11:41:00.103 +05:00 [INF] Executed ViewResult - view Create executed in 46.2495ms.
+2025-12-17 11:41:00.106 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Create (developer_task) in 50.1235ms
+2025-12-17 11:41:00.108 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Create (developer_task)'
+2025-12-17 11:41:00.111 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items/Create - 200 null text/html; charset=utf-8 72.5797ms
+2025-12-17 11:41:00.133 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:41:00.134 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:41:00.148 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 14.2416ms
+2025-12-17 11:41:00.153 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 20.4382ms
+2025-12-17 11:42:06.297 +05:00 [INF] Request starting HTTP/2 POST https://localhost:7041/Items/Create - application/x-www-form-urlencoded 381
+2025-12-17 11:42:06.318 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Create (developer_task)'
+2025-12-17 11:42:06.331 +05:00 [INF] Route matched with {action = "Create", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(developer_task.Models.Item) on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:42:06.408 +05:00 [INF] Executed DbCommand (22ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 1000), @p2='?' (Size = 200), @p3='?' (Precision = 18) (Scale = 2) (DbType = Decimal), @p4='?' (DbType = Int32), @p5='?' (DbType = DateTime2), @p6='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Items] ([CreatedAt], [Description], [Name], [Price], [Quantity], [UpdatedAt], [UserId])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+2025-12-17 11:42:06.424 +05:00 [INF] Removed cache key: user_items_1
+2025-12-17 11:42:06.430 +05:00 [INF] Item created: 1
+2025-12-17 11:42:06.434 +05:00 [INF] Executing RedirectResult, redirecting to /Items.
+2025-12-17 11:42:06.441 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Create (developer_task) in 105.0859ms
+2025-12-17 11:42:06.445 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Create (developer_task)'
+2025-12-17 11:42:06.448 +05:00 [INF] Request finished HTTP/2 POST https://localhost:7041/Items/Create - 302 0 null 151.1487ms
+2025-12-17 11:42:06.456 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items - null null
+2025-12-17 11:42:06.473 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:42:06.479 +05:00 [INF] Route matched with {action = "Index", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:42:06.492 +05:00 [INF] Cache miss for key: user_items_1
+2025-12-17 11:42:06.520 +05:00 [INF] Executed DbCommand (12ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[CreatedAt], [i].[Description], [i].[Name], [i].[Price], [i].[Quantity], [i].[UpdatedAt], [i].[UserId]
+FROM [Items] AS [i]
+WHERE [i].[UserId] = @__userId_0
+ORDER BY [i].[CreatedAt] DESC
+2025-12-17 11:42:06.541 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:42:06.577 +05:00 [INF] Executed ViewResult - view Index executed in 33.3612ms.
+2025-12-17 11:42:06.600 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Index (developer_task) in 108.8946ms
+2025-12-17 11:42:06.606 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:42:06.613 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items - 200 null text/html; charset=utf-8 157.2004ms
+2025-12-17 11:42:06.656 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:06.657 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:06.663 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 7.6679ms
+2025-12-17 11:42:06.696 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 39.3124ms
+2025-12-17 11:42:13.658 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items/Details/1 - null null
+2025-12-17 11:42:13.666 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Details (developer_task)'
+2025-12-17 11:42:13.676 +05:00 [INF] Route matched with {action = "Details", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(Int32) on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:42:13.818 +05:00 [INF] Executed DbCommand (17ms) [Parameters=[@__id_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[CreatedAt], [i].[Description], [i].[Name], [i].[Price], [i].[Quantity], [i].[UpdatedAt], [i].[UserId], [u].[Id], [u].[CreatedAt], [u].[Email], [u].[Name], [u].[PasswordHash], [u].[UpdatedAt]
+FROM [Items] AS [i]
+INNER JOIN [Users] AS [u] ON [i].[UserId] = [u].[Id]
+WHERE [i].[Id] = @__id_0 AND [i].[UserId] = @__userId_1
+2025-12-17 11:42:13.837 +05:00 [INF] Executing ViewResult, running view Details.
+2025-12-17 11:42:13.849 +05:00 [INF] Executed ViewResult - view Details executed in 12.8419ms.
+2025-12-17 11:42:13.851 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Details (developer_task) in 170.134ms
+2025-12-17 11:42:13.853 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Details (developer_task)'
+2025-12-17 11:42:13.856 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items/Details/1 - 200 null text/html; charset=utf-8 198.3735ms
+2025-12-17 11:42:13.884 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:13.889 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:13.893 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 9.7057ms
+2025-12-17 11:42:13.910 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 21.0135ms
+2025-12-17 11:42:17.691 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items/Edit/1 - null null
+2025-12-17 11:42:17.701 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Edit (developer_task)'
+2025-12-17 11:42:17.709 +05:00 [INF] Route matched with {action = "Edit", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Edit(Int32) on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:42:17.725 +05:00 [INF] Executed DbCommand (5ms) [Parameters=[@__id_0='?' (DbType = Int32), @__userId_1='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[CreatedAt], [i].[Description], [i].[Name], [i].[Price], [i].[Quantity], [i].[UpdatedAt], [i].[UserId]
+FROM [Items] AS [i]
+WHERE [i].[Id] = @__id_0 AND [i].[UserId] = @__userId_1
+2025-12-17 11:42:17.732 +05:00 [INF] Executing ViewResult, running view Edit.
+2025-12-17 11:42:17.761 +05:00 [INF] Executed ViewResult - view Edit executed in 30.7518ms.
+2025-12-17 11:42:17.763 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Edit (developer_task) in 50.992ms
+2025-12-17 11:42:17.765 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Edit (developer_task)'
+2025-12-17 11:42:17.768 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items/Edit/1 - 200 null text/html; charset=utf-8 76.7439ms
+2025-12-17 11:42:17.795 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:17.796 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:17.801 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 6.7376ms
+2025-12-17 11:42:17.832 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.3468ms
+2025-12-17 11:42:20.083 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/Items - null null
+2025-12-17 11:42:20.091 +05:00 [INF] Executing endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:42:20.093 +05:00 [INF] Route matched with {action = "Index", controller = "Items"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller developer_task.Controllers.ItemsController (developer_task).
+2025-12-17 11:42:20.099 +05:00 [INF] Cache hit for key: user_items_1
+2025-12-17 11:42:20.100 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:42:20.105 +05:00 [INF] Executed ViewResult - view Index executed in 4.9458ms.
+2025-12-17 11:42:20.108 +05:00 [INF] Executed action developer_task.Controllers.ItemsController.Index (developer_task) in 9.3706ms
+2025-12-17 11:42:20.110 +05:00 [INF] Executed endpoint 'developer_task.Controllers.ItemsController.Index (developer_task)'
+2025-12-17 11:42:20.115 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/Items - 200 null text/html; charset=utf-8 32.1444ms
+2025-12-17 11:42:20.137 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:20.139 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:20.150 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 11.2413ms
+2025-12-17 11:42:20.157 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 20.1979ms
+2025-12-17 11:42:22.007 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/ - null null
+2025-12-17 11:42:22.014 +05:00 [INF] Executing endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:42:22.016 +05:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller developer_task.Controllers.HomeController (developer_task).
+2025-12-17 11:42:22.019 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:42:22.023 +05:00 [INF] Executed ViewResult - view Index executed in 4.5917ms.
+2025-12-17 11:42:22.028 +05:00 [INF] Executed action developer_task.Controllers.HomeController.Index (developer_task) in 9.1401ms
+2025-12-17 11:42:22.031 +05:00 [INF] Executed endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:42:22.034 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/ - 200 null text/html; charset=utf-8 27.3297ms
+2025-12-17 11:42:22.055 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:22.062 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:22.071 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 9.8404ms
+2025-12-17 11:42:22.073 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 18.3125ms
+2025-12-17 11:42:36.646 +05:00 [INF] Request starting HTTP/2 POST https://localhost:7041/Auth/Logout - application/x-www-form-urlencoded 225
+2025-12-17 11:42:36.654 +05:00 [INF] Executing endpoint 'developer_task.Controllers.AuthController.Logout (developer_task)'
+2025-12-17 11:42:36.659 +05:00 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Logout() on controller developer_task.Controllers.AuthController (developer_task).
+2025-12-17 11:42:36.666 +05:00 [INF] AuthenticationScheme: Cookies signed out.
+2025-12-17 11:42:36.669 +05:00 [INF] Executing RedirectResult, redirecting to /.
+2025-12-17 11:42:36.671 +05:00 [INF] Executed action developer_task.Controllers.AuthController.Logout (developer_task) in 7.5973ms
+2025-12-17 11:42:36.673 +05:00 [INF] Executed endpoint 'developer_task.Controllers.AuthController.Logout (developer_task)'
+2025-12-17 11:42:36.675 +05:00 [INF] Request finished HTTP/2 POST https://localhost:7041/Auth/Logout - 302 0 null 29.3293ms
+2025-12-17 11:42:36.679 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/ - null null
+2025-12-17 11:42:36.688 +05:00 [INF] Executing endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:42:36.690 +05:00 [INF] Route matched with {action = "Index", controller = "Home"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Index() on controller developer_task.Controllers.HomeController (developer_task).
+2025-12-17 11:42:36.696 +05:00 [INF] Executing ViewResult, running view Index.
+2025-12-17 11:42:36.702 +05:00 [INF] Executed ViewResult - view Index executed in 5.5522ms.
+2025-12-17 11:42:36.705 +05:00 [INF] Executed action developer_task.Controllers.HomeController.Index (developer_task) in 8.9007ms
+2025-12-17 11:42:36.708 +05:00 [INF] Executed endpoint 'developer_task.Controllers.HomeController.Index (developer_task)'
+2025-12-17 11:42:36.710 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/ - 200 null text/html; charset=utf-8 30.9665ms
+2025-12-17 11:42:36.742 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - null null
+2025-12-17 11:42:36.743 +05:00 [INF] Request starting HTTP/2 GET https://localhost:7041/_vs/browserLink - null null
+2025-12-17 11:42:36.747 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_framework/aspnetcore-browser-refresh.js - 200 16513 application/javascript; charset=utf-8 5.7187ms
+2025-12-17 11:42:36.759 +05:00 [INF] Request finished HTTP/2 GET https://localhost:7041/_vs/browserLink - 200 null text/javascript; charset=UTF-8 15.9007ms
